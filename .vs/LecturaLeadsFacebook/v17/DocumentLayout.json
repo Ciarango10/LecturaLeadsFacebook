@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VS\\LecturaLeadsFacebook\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B9ED7E6-66B2-4644-BB24-1E2599C3F353}|LecturaLeadsFacebook.csproj|d:\\vs\\lecturaleadsfacebook\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B9ED7E6-66B2-4644-BB24-1E2599C3F353}|LecturaLeadsFacebook.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B9ED7E6-66B2-4644-BB24-1E2599C3F353}|LecturaLeadsFacebook.csproj|d:\\vs\\lecturaleadsfacebook\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8B9ED7E6-66B2-4644-BB24-1E2599C3F353}|LecturaLeadsFacebook.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B9ED7E6-66B2-4644-BB24-1E2599C3F353}|LecturaLeadsFacebook.csproj|d:\\vs\\lecturaleadsfacebook\\models\\fielddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B9ED7E6-66B2-4644-BB24-1E2599C3F353}|LecturaLeadsFacebook.csproj|solutionrelative:models\\fielddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B9ED7E6-66B2-4644-BB24-1E2599C3F353}|LecturaLeadsFacebook.csproj|d:\\vs\\lecturaleadsfacebook\\services\\facebookleadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B9ED7E6-66B2-4644-BB24-1E2599C3F353}|LecturaLeadsFacebook.csproj|solutionrelative:services\\facebookleadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B9ED7E6-66B2-4644-BB24-1E2599C3F353}|LecturaLeadsFacebook.csproj|d:\\vs\\lecturaleadsfacebook\\models\\formleads.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B9ED7E6-66B2-4644-BB24-1E2599C3F353}|LecturaLeadsFacebook.csproj|solutionrelative:models\\formleads.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B9ED7E6-66B2-4644-BB24-1E2599C3F353}|LecturaLeadsFacebook.csproj|d:\\vs\\lecturaleadsfacebook\\models\\lead.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B9ED7E6-66B2-4644-BB24-1E2599C3F353}|LecturaLeadsFacebook.csproj|solutionrelative:models\\lead.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{131369f2-062d-44a2-8671-91ff31efb4f4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\VS\\LecturaLeadsFacebook\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\VS\\LecturaLeadsFacebook\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-13T01:42:30.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FieldData.cs",
+              "DocumentMoniker": "D:\\VS\\LecturaLeadsFacebook\\Models\\FieldData.cs",
+              "RelativeDocumentMoniker": "Models\\FieldData.cs",
+              "ToolTip": "D:\\VS\\LecturaLeadsFacebook\\Models\\FieldData.cs",
+              "RelativeToolTip": "Models\\FieldData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T18:24:46.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormLeads.cs",
+              "DocumentMoniker": "D:\\VS\\LecturaLeadsFacebook\\Models\\FormLeads.cs",
+              "RelativeDocumentMoniker": "Models\\FormLeads.cs",
+              "ToolTip": "D:\\VS\\LecturaLeadsFacebook\\Models\\FormLeads.cs",
+              "RelativeToolTip": "Models\\FormLeads.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T18:24:45.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Lead.cs",
+              "DocumentMoniker": "D:\\VS\\LecturaLeadsFacebook\\Models\\Lead.cs",
+              "RelativeDocumentMoniker": "Models\\Lead.cs",
+              "ToolTip": "D:\\VS\\LecturaLeadsFacebook\\Models\\Lead.cs",
+              "RelativeToolTip": "Models\\Lead.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T18:24:44.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VS\\LecturaLeadsFacebook\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\VS\\LecturaLeadsFacebook\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T18:22:06.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FacebookLeadService.cs",
+              "DocumentMoniker": "D:\\VS\\LecturaLeadsFacebook\\Services\\FacebookLeadService.cs",
+              "RelativeDocumentMoniker": "Services\\FacebookLeadService.cs",
+              "ToolTip": "D:\\VS\\LecturaLeadsFacebook\\Services\\FacebookLeadService.cs",
+              "RelativeToolTip": "Services\\FacebookLeadService.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowAsAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T18:22:03.087Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
